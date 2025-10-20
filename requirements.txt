@@ -1,0 +1,17 @@
+numpy
+scipy
+tqdm
+opencv-python
+scikit-image
+openslide-python
+
+# nnUNet models
+torch>=2.0
+nnunetv2
+torch-geometric==2.6.1
+
+# GTFuse (SegFormer + GCN)
+tensorflow==2.10.1
+spektral==1.3.1
+transformers==4.36.2
+
