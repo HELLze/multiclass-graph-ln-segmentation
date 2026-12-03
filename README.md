@@ -4,15 +4,15 @@
 
 Official code release for the manuscript:  
 **“Multi-Class Graph-Based Tissue Context Modeling for Lymph Node Segmentation in Complex Histology Resections”**  
-*Artificial Intelligence in Medicine (under review, 2025)*
+*under review, 2026*
 
 This repository provides end-to-end inference pipelines for:
 
-- **GTFuse** (multi-class SegFormer + Graph Convolutional Network), originally published in *MIUA 2025*
+- **GTFuse** (multi-class SegFormer + Graph Convolutional Network), originally presented and published in [*MIUA 2025*](https://link.springer.com/chapter/10.1007/978-3-031-98694-9_7)
 - **nnUNet baselines** (binary and multi-class segmentation)
 - **nnUNet + Graph Transformer hybrid** (context-aware refinement using superpixel graphs)
 
-> **Note:** Model weights will be uploaded to **Zenodo upon acceptance** of the manuscript.
+> **Note:** Model weights are uploaded to **Zenodo** (link: https://zenodo.org/records/24747116).
 
 
 ---
@@ -21,8 +21,8 @@ This repository provides end-to-end inference pipelines for:
 
 | Path / Name               | Description                                                                 |
 |--------------------------|-----------------------------------------------------------------------------|
-| `nnunetgraph.ipynb`      | Inference notebook for nnUNet (binary/multiclass) and nnUNet+Graph pipeline |
-| `GTFuse.ipynb`           | Inference notebook for original GTFuse model                                |
+| `nnunetgraph.ipynb`      | Google Colab Inference notebook for nnUNet (binary/multiclass) and nnUNet+Graph pipeline |
+| `GTFuse.ipynb`           | Google Colab Inference notebook for original GTFuse model                                |
 | `sample_input_0625x/`    | Sample WSIs resized to 0.625× (Camelyon17 subset)                           |
 | `GTFuse_weights/`        | *(from Zenodo)* SegFormer + GCN weights for GTFuse                          |
 | `GraphTransformerModel/` | *(from Zenodo)* Graph Transformer weights                                   |
@@ -45,11 +45,11 @@ Run the models using the following notebooks:
 
 ---
 
-## 🔗 Pretrained Weights (coming soon)
+## 🔗 Pretrained Weights (available in [Zenodo](https://zenodo.org/records/24747116))
 
-- ✅ nnUNet 4-class model + graph transformer — *(Zenodo link upon acceptance)*
-- ✅ Binary nnUNet baseline — *(Zenodo link upon acceptance)*
-- ✅ GTFuse SegFormer + GCN weights — *(Zenodo link upon acceptance)*
+- ✅ nnUNet 4-class model + graph transformer 
+- ✅ Binary nnUNet baseline 
+- ✅ GTFuse SegFormer + GCN weights 
 
 
 ---
@@ -63,6 +63,6 @@ Sample WSIs at 0.625× magnification from the Camelyon17 dataset are provided in
 
 ## 📚 Citation
 
-If you use this code, please cite: <>
+If you use this code, please cite: <citation after publication>
 
 
