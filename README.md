@@ -4,7 +4,7 @@
 
 Official code release for the manuscript:  
 **“Multi-Class Graph-Based Tissue Context Modeling for Lymph Node Segmentation in Complex Histology Resections”**  
-*under review, 2026*
+*Journal of Pathology Informatics, 2026*
 
 This repository provides end-to-end inference pipelines for:
 
@@ -63,6 +63,6 @@ Sample WSIs at 0.625× magnification from the Camelyon17 dataset are provided in
 
 ## 📚 Citation
 
-If you use this code, please cite: <citation after publication>
+If you use this code, please cite: (manuscript accepted, not published yet. Citation will be included soon)
 
 
